@@ -35,14 +35,14 @@ How we'll reach them: the TapeOut and X Layer communities on X and Telegram, the
 
 ## Business model
 
-The core lookup stays free: no wallet, no sign-up, and no charge to read a circuit, follow its lineage, check copy-twins, or replay it in the browser.
+The public lookup stays free: no wallet, no sign-up, and no charge to read a circuit, follow its REF lineage, check exact-byte copy-twins, or replay it in the browser.
 
-Proposed revenue, not live today:
+Paid features are planned, not live. Prices below are indicative and may change.
 
-1. **Paid API and indexer access**, plus **copy or citation alerts** ("someone reused or copied your circuit"), for builders and processor owners who want a fresher index than the public snapshot and a ping when the graph around their circuits changes.
-2. **Later: attribution or royalty rails for REF reuse** — optional infrastructure so credited reuse can carry a payment. This is a direction, not a shipped feature.
+- **Design houses and IP owners** pay for ongoing monitoring and formal records: alerts when a matching (byte-identical or REF-related) design appears in the index; PDF reports or provenance certificates of the on-chain record (owner, netlist hash, tape-out time, copy-twins, and REF lineage); and an API for bulk checks. A certificate is a record of what the chain and index show, not a legal proof of originality. Planned price: **$99 per organization per month**, or **$990 per year**.
+- **Anchoring** (planned): a small fee to register a tape-out record and issue that certificate. Planned price: **$19 per registration**, plus any network fee.
 
-Why someone would pay and keep using it: the public site is a snapshot (currently X Layer block **75,628,053**, 11 Nov 2026). Alerts and a maintained index are only useful if they stay current; that's the retention loop. Traced does not sell usage counts — `eval()` and `step()` leave no on-chain trace.
+The public site is a snapshot (currently X Layer block **75,628,053**, 11 Nov 2026). Alerts and a maintained index are only useful if they stay current. Traced does not sell usage counts — `eval()` and `step()` leave no on-chain trace.
 
 ## TapeOut features used
 
